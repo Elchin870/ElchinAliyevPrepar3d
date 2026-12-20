@@ -166,7 +166,7 @@ namespace ElchinAliyevPrepar3d.Services
                 Requests.AircraftData,
                 Definitions.AircraftData,
                 SimConnect.SIMCONNECT_OBJECT_ID_USER,
-                SIMCONNECT_PERIOD.SECOND,
+                SIMCONNECT_PERIOD.SIM_FRAME,
                 SIMCONNECT_DATA_REQUEST_FLAG.DEFAULT,
                 0,
                 0,
